@@ -2,10 +2,10 @@ Welcome to the redir wiki!
 
 ## Who is using `redir`?
 
-- [changkun.de](https://changkun.de)
-- [golang.design](https://golang.design)
-- [qcrao.com](https://qcrao.com)
-
+- [changkun.de](https://changkun.de/s/)
+- [golang.design](https://golang.design/s/)
+- [qcrao.com](https://qcrao.com/s/)
+- [gonewspaper.org](https://gonewspaper.org/s/)
 
 ## Troubleshooting
 
