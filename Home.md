@@ -1,5 +1,9 @@
 Welcome to the redir wiki!
 
+## Why `redir` is GDPR compliant?
+
+TODO
+
 ## Who is using `redir`?
 
 - [changkun.de](https://changkun.de/s/)
